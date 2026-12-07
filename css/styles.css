@@ -81,8 +81,8 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-block: 1.3rem;
-  flex-wrap: wrap;
+  padding-block: 1.35rem;
+  flex-wrap: nowrap;
 }
 
 .sr-only {
@@ -111,13 +111,13 @@ body {
 
 .brand-banner-logo {
   display: block;
-  height: 164px;
+  height: 205px;
   width: auto;
-  max-width: min(680px, 82vw);
+  max-width: min(820px, 86vw);
   object-fit: contain;
   object-position: right center;
   transform: translateY(-2px);
-  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.42));
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
   transition: transform 0.2s ease;
 }
 
@@ -941,5 +941,5 @@ body {
   html { font-size: 16.5px; }
   .portal-hero { grid-template-columns: 1fr; padding: 1.4rem; }
   .apps-grid { grid-template-columns: 1fr; }
-  .brand-banner-logo { height: 112px; max-width: calc(100vw - 84px); }
+  .brand-banner-logo { height: 132px; max-width: calc(100vw - 78px); }
 }

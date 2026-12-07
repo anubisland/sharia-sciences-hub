@@ -1,13 +1,13 @@
-const CACHE_NAME = 'sharia-sciences-hub-v1.0.3';
+const CACHE_NAME = 'sharia-sciences-hub-v1.0.4';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './css/styles.css?v=1.0.3',
+  './css/styles.css?v=1.0.4',
   './js/app.js?v=1.0.0',
   './assets/pattern-header.svg',
   './assets/pattern-page.svg',
-  './icons/header-logo.png?v=1.0.3',
+  './icons/header-logo.png?v=1.0.4',
   './icons/header-logo.png',
   './icons/icon-152.png',
   './icons/icon-192.png',
