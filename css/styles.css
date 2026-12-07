@@ -803,11 +803,30 @@ body {
 [data-theme="dark"] .node-wahy { background: rgba(217, 119, 6, 0.25); }
 [data-theme="dark"] .node-maqasid { background: rgba(5, 150, 105, 0.25); }
 
-.map-arrow {
+.map-step {
+  font-size: 0.76rem;
   font-weight: 700;
-  font-size: 0.86rem;
-  color: var(--gold);
+  color: var(--ink-muted);
 }
+
+.map-arrow {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--gold);
+  padding-inline: 0.25rem;
+}
+
+.map-arrow i {
+  font-style: normal;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.map-arrow .arrow-mobile { display: none; }
 
 .empty-search {
   text-align: center;
@@ -966,6 +985,10 @@ body {
   .portal-hero { grid-template-columns: 1fr; padding: 1.4rem; }
   .apps-grid { grid-template-columns: 1fr; }
   .brand-banner-logo { max-height: 118px; max-width: 100%; }
+  .map-flow { flex-direction: column; }
+  .map-node { width: 100%; flex: none; }
+  .map-arrow .arrow-desktop { display: none; }
+  .map-arrow .arrow-mobile { display: inline; }
 }
 
 @media (max-width: 600px) {
