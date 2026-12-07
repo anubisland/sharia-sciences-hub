@@ -187,7 +187,7 @@
     const btn = $('#themeToggleBtn');
     if (btn) btn.textContent = state.theme === 'dark' ? '☀️' : '🌙';
     const meta = $('#metaThemeColor');
-    if (meta) meta.setAttribute('content', state.theme === 'dark' ? '#07120E' : '#0F4C3A');
+    if (meta) meta.setAttribute('content', state.theme === 'dark' ? '#07120E' : '#FAF8F5');
   }
 
   function updateQuickResume() {
