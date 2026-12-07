@@ -393,33 +393,49 @@ body {
 }
 
 .section-header {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.35rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 5px solid var(--emerald);
 }
 
-.section-badge {
-  display: inline-block;
-  font-size: 0.84rem;
-  font-weight: 700;
-  padding: 0.3rem 0.95rem;
-  border-radius: 999px;
-  margin-bottom: 0.45rem;
+.section-header-maqasid {
+  border-inline-start-color: #0E7C66;
 }
 
-.badge-maqasid {
-  background: linear-gradient(135deg, #0E7C66 0%, #159A7E 100%);
-  color: #FFFFFF;
-}
-
-.badge-alah {
-  background: linear-gradient(135deg, #B83B5E 0%, #D45679 100%);
-  color: #FFFFFF;
+.section-header-alah {
+  border-inline-start-color: #BE123C;
 }
 
 .section-header h2 {
-  margin: 0;
+  margin: 0 0 0.3rem;
   font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.3;
   color: var(--ink);
+}
+
+.section-header-maqasid h2 {
+  color: #0B5C4B;
+}
+
+.section-header-alah h2 {
+  color: #9F1239;
+}
+
+[data-theme="dark"] .section-header-maqasid h2 {
+  color: #6EE7B7;
+}
+
+[data-theme="dark"] .section-header-alah h2 {
+  color: #FDA4AF;
+}
+
+.section-sub {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--ink-2);
 }
 
 .apps-grid {
