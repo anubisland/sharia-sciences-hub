@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F4C3A" id="metaThemeColor" />
+  <meta name="description" content="البوابة الجامعة التفاعلية لمنظومة العلوم الشرعية: علوم المقاصد (العقيدة، القرآن، الحديث، الفقه، السيرة، التزكية) وعلوم الآلة (أصول الفقه، القواعد والمقاصد، علوم اللغة العربية)." />
+  <title>منظومة العلوم الشرعية | البوابة التفاعلية الجامعة — anubisland</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css?v=1.0.0" />
+</head>
+<body>
+  <!-- Ornate Curved Islamic Portal Header -->
+  <header class="portal-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <div class="brand-emblem" aria-hidden="true">✦</div>
+        <div>
+          <h1>منظومة العلوم الشرعية</h1>
+          <p class="brand-sub">البوابة التفاعلية الجامعة — علوم المقاصد وعلوم الآلة • <strong>anubisland</strong></p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button type="button" class="header-pill" id="quickResumeBtn" hidden>
+          <span>▶ متابعة:</span>
+          <strong id="quickResumeLabel"></strong>
+        </button>
+        <button type="button" class="header-icon-btn" id="themeToggleBtn" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container portal-main">
+    <!-- Hero & Authoritative Classification Banner -->
+    <section class="portal-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-body">
+        <span class="hero-kicker">✦ 7 تطبيقات تفاعلية صوتية متكاملة على منهج أهل السنة والجماعة</span>
+        <h2>العلوم الشرعية: منظومة متكاملة من الغايات والوسائل</h2>
+        <p class="hero-lead">
+          <strong>العلوم الشرعية</strong> هي منظومة المعارف المستنبطة من الوحي الإلهي (القرآن الكريم والسنة النبوية) أو الخادمة لفهمه وتطبيقه، والتي تهدف إلى ضبط عقيدة المسلم، وتنظيم عباداته ومعاملاته، وتهذيب سلوكه. ويقسّم العلماء هذه المنظومة إلى قسمين رئيسيين: <strong>علوم المقاصد (الغايات)</strong>، و<strong>علوم الآلة (الوسائل)</strong> التي لا غنى عنها لفهم النصوص فهماً صحيحاً.
+        </p>
+
+        <!-- Smart Search + Quick Filter Bar -->
+        <div class="smart-toolbar">
+          <div class="smart-search-wrap">
+            <span class="search-ico" aria-hidden="true">🔍</span>
+            <input type="search" id="hubSearchInput" placeholder="ابحث عن علم أو موضوع (التوحيد، التجويد، الإسناد، الميراث، القواعد، البلاغة...)" autocomplete="off" />
+          </div>
+          <div class="filter-group" role="tablist" aria-label="تصفية العلوم">
+            <button type="button" class="filter-chip active" data-filter="all">الكل (7)</button>
+            <button type="button" class="filter-chip" data-filter="maqasid">علوم المقاصد (6)</button>
+            <button type="button" class="filter-chip" data-filter="alah">علوم الآلة (1)</button>
+            <button type="button" class="filter-chip" data-filter="favorites">المفضلة ★</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smart Learning Path Advisor -->
+      <aside class="advisor-panel" aria-label="مرشد المسار الذكي">
+        <div class="advisor-head">
+          <span>🧭 مرشد المسار الذكي</span>
+          <small>اختر هدفك لنرشّح لك التطبيق الأنسب</small>
+        </div>
+        <div class="advisor-chips" id="advisorChips">
+          <button type="button" class="advisor-chip" data-goal="beginner">🌱 مسار البداية المتدرج</button>
+          <button type="button" class="advisor-chip" data-goal="worship">🕌 ضبط العبادات والمعاملات</button>
+          <button type="button" class="advisor-chip" data-goal="texts">📖 تدبر القرآن والسنة</button>
+          <button type="button" class="advisor-chip" data-goal="heart">🌿 تزكية النفس والسيرة</button>
+          <button type="button" class="advisor-chip" data-goal="deduction">⚖️ أدوات الاستنباط واللغة</button>
+        </div>
+        <div class="advisor-result" id="advisorResult" hidden></div>
+      </aside>
+    </section>
+
+    <!-- SECTION 1: علوم المقاصد (الأصول والغايات) -->
+    <section class="category-section" id="sectionMaqasid">
+      <div class="section-header">
+        <div class="section-badge badge-maqasid">أولاً: علوم المقاصد (الأصول والغايات)</div>
+        <h2>العلوم التي تُطلب لذاتها لاتصالها المباشر بمضامين الوحي وتشريعاته</h2>
+      </div>
+      <div class="apps-grid" id="maqasidGrid"></div>
+    </section>
+
+    <!-- SECTION 2: علوم الآلة (الوسائل المساعدة) -->
+    <section class="category-section" id="sectionAlah">
+      <div class="section-header">
+        <div class="section-badge badge-alah">ثانياً: علوم الآلة (الوسائل المساعدة)</div>
+        <h2>العلوم التي تُمكّن الباحث وطالب العلم من استنباط الأحكام وفهم النصوص بدقة دون تحريف</h2>
+      </div>
+      <div class="alah-showcase" id="alahGrid"></div>
+    </section>
+
+    <!-- Empty search state -->
+    <div class="empty-search" id="emptySearchState" hidden>
+      <p>لم يتم العثور على علم مطابق لبحثك. جرّب كلمة أخرى أو اضغط «الكل».</p>
+    </div>
+
+    <!-- Interactive Knowledge Relationship Map -->
+    <section class="map-section">
+      <div class="map-card">
+        <h3>🔗 كيف تتكامل علوم الآلة مع علوم المقاصد؟</h3>
+        <div class="map-flow">
+          <div class="map-node node-alah">
+            <strong>علوم الآلة (الوسائل)</strong>
+            <span>النحو والبلاغة + أصول الفقه + القواعد والمقاصد</span>
+          </div>
+          <div class="map-arrow" aria-hidden="true">← تُمكّن من فهم →</div>
+          <div class="map-node node-wahy">
+            <strong>الوحي المعصوم</strong>
+            <span>القرآن الكريم والسنة النبوية الصحيحة</span>
+          </div>
+          <div class="map-arrow" aria-hidden="true">← تُثمر →</div>
+          <div class="map-node node-maqasid">
+            <strong>علوم المقاصد (الغايات)</strong>
+            <span>عقيدة صحيحة + فقه منضبط + سيرة وقدوة + قلب سليم</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Smart Embedded App Dock (Open any of the 7 apps inside a unified switcher workspace) -->
+  <div class="workspace-overlay" id="workspaceOverlay" hidden role="dialog" aria-modal="true" aria-label="غرفة التعلّم المدمجة">
+    <div class="workspace-topbar">
+      <div class="workspace-title-group">
+        <button type="button" class="ws-close-btn" id="wsCloseBtn" title="العودة للبوابة">✕ إغلاق</button>
+        <strong id="wsCurrentTitle"></strong>
+      </div>
+      <div class="workspace-switcher" id="wsSwitcher" aria-label="تبديل سريع بين التطبيقات"></div>
+      <div class="workspace-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="ws-ext-btn" id="wsExternalLink">فتح في نافذة مستقلة ↗</a>
+      </div>
+    </div>
+    <div class="workspace-frame-wrap">
+      <div class="ws-loader" id="wsLoader">
+        <div class="spinner"></div>
+        <span>جارٍ فتح التطبيق داخل البوابة...</span>
+      </div>
+      <iframe id="wsIframe" title="عارض التطبيق المدمج" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <footer class="portal-footer">
+    <div class="container">
+      <p>منظومة العلوم الشرعية — <strong>anubisland</strong> • جميع التطبيقات السبعة صوتية وتفاعلية وتعمل كتطبيقات PWA</p>
+    </div>
+  </footer>
+
+  <script src="./js/app.js?v=1.0.0"></script>
+</body>
+</html>
