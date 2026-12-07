@@ -85,10 +85,44 @@ body {
   flex-wrap: wrap;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
 .brand-lockup {
   display: flex;
   align-items: center;
   gap: 0.9rem;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.brand-banner-link {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.brand-banner-logo {
+  display: block;
+  height: 108px;
+  width: auto;
+  max-width: min(460px, 70vw);
+  object-fit: contain;
+  object-position: right center;
+  transform: translateY(-2px);
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.38));
+  transition: transform 0.2s ease;
+}
+
+.brand-banner-link:hover .brand-banner-logo {
+  transform: translateY(-2px) scale(1.015);
 }
 
 .brand-emblem {
@@ -906,4 +940,5 @@ body {
 @media (max-width: 920px) {
   .portal-hero { grid-template-columns: 1fr; padding: 1.4rem; }
   .apps-grid { grid-template-columns: 1fr; }
+  .brand-banner-logo { height: 82px; max-width: calc(100vw - 110px); }
 }

@@ -1,12 +1,17 @@
-const CACHE_NAME = 'sharia-sciences-hub-v1.0.0';
+const CACHE_NAME = 'sharia-sciences-hub-v1.0.1';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './css/styles.css?v=1.0.0',
+  './css/styles.css?v=1.0.1',
   './js/app.js?v=1.0.0',
   './assets/pattern-header.svg',
-  './assets/pattern-page.svg'
+  './assets/pattern-page.svg',
+  './icons/header-logo.png?v=1.0.0',
+  './icons/header-logo.png',
+  './icons/icon-152.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
