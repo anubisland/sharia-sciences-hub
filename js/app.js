@@ -31,7 +31,7 @@
       emoji: '📖',
       theme: 'theme-gold',
       url: 'https://anubisland.github.io/ulum-al-quran/',
-      iconUrl: 'https://anubisland.github.io/ulum-al-quran/icons/icon-192.png',
+      iconUrl: 'https://anubisland.github.io/ulum-al-quran/icon-192.png',
       description: 'تشمل بيان معاني آيات القرآن الكريم، وأسباب النزول، والناسخ والمنسوخ، وأحكام التجويد والقراءات.',
       tags: ['🎧 صوتي', 'أسباب النزول', 'الناسخ والمنسوخ', 'التجويد والتفسير'],
       keywords: 'القرآن التفسير التجويد القراءات أسباب النزول المكي المدني الناسخ المنسوخ'
