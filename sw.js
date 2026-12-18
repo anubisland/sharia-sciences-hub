@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sharia-sciences-hub-v1.0.9';
+const CACHE_NAME = 'sharia-sciences-hub-v1.0.10';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -39,6 +39,12 @@ self.addEventListener('fetch', (e) => {
         }
         return res;
       })
-      .catch(() => caches.match(e.request))
+      .catch(() =>
+        caches.match(e.request).then(
+          (hit) =>
+            hit ||
+            (e.request.mode === 'navigate' ? caches.match('./index.html') : Response.error())
+        )
+      )
   );
 });
